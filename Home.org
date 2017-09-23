@@ -2,4 +2,4 @@ Welcome to the experimental wiki!
 
 * Topics
 
- - [[file:Software_Engineering/index.org][Software Engineering]]
+ - [[file:Software_Engineering][Software Engineering]]
